@@ -297,8 +297,9 @@ launch_windows() {
       fi
     done
 
-    # Give it a moment more to fully initialize
-    sleep 3
+    # Give the RDP service time to fully initialize after port opens
+    echo "RDP port is open. Finalizing startup..."
+    sleep 20
   fi
 
   # Extract credentials from compose file
